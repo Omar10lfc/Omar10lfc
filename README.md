@@ -40,7 +40,7 @@ I build RAG pipelines, multi-agent systems, and Arabic NLP models, and I test ea
 | [Alexandria Port Digital Twin](https://github.com/Omar10lfc/REPO-NAME) | Graduation project: CP-SAT berth allocation solver and IsolationForest disruption detection | 47% less vessel wait time |
 
 **More:**
-[AI Resume Optimizer](https://github.com/Omar10lfc/REPO-NAME), a LangGraph agent with a self-correcting critic loop
+
 
 ---
 
