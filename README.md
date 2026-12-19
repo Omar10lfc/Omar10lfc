@@ -26,7 +26,7 @@ I build RAG pipelines, multi-agent systems, and Arabic NLP models, and I test ea
 
 - Building RAG and multi-agent systems, with a focus on Arabic NLP and operations optimization
 - Looking for AI/ML Engineer roles across Egypt, MENA, and remote
-- Following football data and supporting Liverpool FC. It's how [FilGoalBot](https://github.com/Omar10lfc/REPO-NAME) started
+- Following football data and supporting Liverpool FC. this's how [FilGoalBot](https://github.com/Omar10lfc/REPO-NAME) started
 
 ---
 
