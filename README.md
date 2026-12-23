@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Omar Mashaly </h1>
-<h3 align="center">AI Engineer| AWS AI & ML Scholar</h3>
+<h3 align="center">AI Engineer | AWS AI & ML Scholar</h3>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/omar-mashaly">
